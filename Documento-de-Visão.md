@@ -16,3 +16,6 @@ TEXTO Oportunidade de Negócios
 ## 2.2 Instrução do problema
 |O problema seria| PROBLEMA |
 |----------------|----------|
+|**que afeta**|AFETA...|
+|**cujo impacto é**| IMPACTA...|
+|**e uma boa solução seria**| SOLUCAO ...|
