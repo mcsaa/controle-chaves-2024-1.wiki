@@ -14,8 +14,8 @@ TEXTO Visão geral
 TEXTO Oportunidade de Negócios
 
 ## 2.2 Instrução do problema
-|O problema seria| PROBLEMA |
+|O problema seria| dificuldade de controlar entrega/posse das chaves |
 |----------------|----------|
-|**que afeta**|AFETA...|
-|**cujo impacto é**| IMPACTA...|
-|**e uma boa solução seria**| SOLUCAO ...|
+|**que afeta**| servidores e alunos |
+|**cujo impacto é**| a limpeza dos laboratórios e aulas|
+|**e uma boa solução seria**| uma aplição web para o cadastro das entregas e posse das chaves|
