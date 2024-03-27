@@ -20,3 +20,12 @@ Em um ambiente onde a segurança é primordial, cada entrega de chave requer um 
 |**que afeta**| servidores e alunos |
 |**cujo impacto é**| atrasar aula, não ter limpeza dos ambientes, não saber com quem está a chave e trocas de fechadura|
 |**e uma boa solução seria**| uma aplição web para o cadastro das entregas e posse das chaves|
+
+## 2.3 Instrução de posição do produto
+| **Para** | os servidores e alunos |
+|----------------|----------|
+|**Que**|necessitam de uma ferramenta para o controle das entregas e posse das chaves|
+|**O**|Projeto Keys é uma aplicação web|
+| **Que** |identifica o servidor e/ou aluno de posse da chave e o momento(data e hora) de entrega e devolução.|
+|**Diferente do**|método atual e manual |
+|**Nosso produto**|é uma alternativa segura e eficiente para o controle de entrega/posse das chaves.|
