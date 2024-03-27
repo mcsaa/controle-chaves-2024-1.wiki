@@ -15,7 +15,7 @@ TEXTO Visão geral
 
 # 2. Posição
 ## 2.1 Oportunidade de Negócios
-TEXTO Oportunidade de Negócios
+Em um ambiente onde a segurança é primordial, cada entrega de chave requer um controle minucioso. Nossa aplicação web oferece uma plataforma centralizada, onde cada solicitação, entrega e devolução de chaves são registradas de forma sistemática. Adeus aos registros em papel propensos a erros e à confusão de comunicação. Com a nossa solução, cada passo é digitalizado, rastreável e facilmente acessível.
 
 ## 2.2 Instrução do problema
 |O problema seria| dificuldade de controlar/monitorar entrega das chaves dos setoress |
