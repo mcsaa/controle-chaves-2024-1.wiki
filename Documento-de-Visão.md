@@ -14,8 +14,8 @@ TEXTO Visão geral
 TEXTO Oportunidade de Negócios
 
 ## 2.2 Instrução do problema
-|O problema seria| dificuldade de controlar entrega/posse das chaves |
+|O problema seria| dificuldade de controlar/monitorar entrega das chaves dos setoress |
 |----------------|----------|
 |**que afeta**| servidores e alunos |
-|**cujo impacto é**| a limpeza dos laboratórios e aulas|
+|**cujo impacto é**| atrasar aula, não ter limpeza dos ambientes, não saber com quem está a chave e trocas de fechadura|
 |**e uma boa solução seria**| uma aplição web para o cadastro das entregas e posse das chaves|
