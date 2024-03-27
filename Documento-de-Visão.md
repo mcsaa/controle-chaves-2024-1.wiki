@@ -10,9 +10,6 @@ A direção busca uma solução em software para substituir um sistema previamen
 
 O software, a ser implementado, deve monitorar a presença e atividades escolares dos alunos mantendo os responsáveis informados.
 
-## 1.3 Visão geral
-TEXTO Visão geral
-
 # 2. Posição
 ## 2.1 Oportunidade de Negócios
 Em um ambiente onde a segurança é primordial, cada entrega de chave requer um controle minucioso. Nossa aplicação web oferece uma plataforma centralizada, onde cada solicitação, entrega e devolução de chaves são registradas de forma sistemática. Adeus aos registros em papel propensos a erros e à confusão de comunicação. Com a nossa solução, cada passo é digitalizado, rastreável e facilmente acessível.
